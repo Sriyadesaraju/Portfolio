@@ -1,0 +1,154 @@
+.connect-section {
+  min-height: 100vh;
+  padding: 10rem 3rem;
+  display: flex;
+  align-items: flex-start;
+}
+
+.connect-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.connect-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 4rem;
+  position: relative;
+}
+
+.section-number {
+  font-family: var(--font-archivo);
+  font-weight: 400;
+  font-size: 1rem;
+  color: var(--text-dark);
+  letter-spacing: 0.05em;
+}
+
+.section-label {
+  font-family: var(--font-archivo);
+  font-weight: 400;
+  font-size: 20px;
+  color: var(--text-dark);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.connect-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: flex-start;
+}
+
+.connect-left {
+  display: flex;
+  align-items: flex-start;
+}
+
+.connect-title {
+  font-family: var(--font-golas);
+  font-weight: 700;
+  font-size: clamp(2rem, 5vw, 6rem);
+  color: var(--text-dark);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.connect-right {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.connect-prompt {
+  font-family: var(--font-golas);
+  font-weight: 600;
+  font-size: 1.25rem;
+  color: var(--text-dark);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.connect-intro {
+  font-family: var(--font-golas);
+  font-weight: 400;
+  font-size: 1rem;
+  color: var(--text-dark);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.interests-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.interest-tag {
+  font-family: var(--font-golas);
+  font-weight: 400;
+  font-size: 0.875rem;
+  color: var(--text-dark);
+  background: transparent;
+  border: 1px solid var(--text-dark);
+  border-radius: 8px;
+  padding: 0.75rem 1.5rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  transition: all 0.3s;
+  cursor: default;
+}
+
+.interest-tag:hover {
+  background: var(--text-dark);
+  color: var(--background);
+}
+
+.hamburger-button {
+  position: absolute;
+  bottom: -60px;
+  right: 0;
+  width: 60px;
+  height: 60px;
+  background: var(--accent-orange);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: transform 0.3s;
+  z-index: 10;
+}
+
+.hamburger-button:hover {
+  transform: scale(1.1);
+}
+
+.connect-right {
+  position: relative;
+}
+
+@media screen and (max-width: 968px) {
+  .connect-content {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .connect-left {
+    justify-content: center;
+  }
+
+  .connect-section {
+    padding: 3rem 2rem;
+  }
+}

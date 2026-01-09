@@ -1,0 +1,131 @@
+.self-section {
+  min-height: 100vh;
+  padding: 4rem 3rem;
+  display: flex;
+  align-items: flex-start;
+}
+
+.self-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.self-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4rem;
+}
+
+.section-number {
+  font-family: var(--font-archivo);
+  font-weight: 400;
+  font-size: 1rem;
+  color: var(--text-dark);
+  letter-spacing: 0.05em;
+}
+
+.section-label {
+  font-family: var(--font-archivo);
+  font-weight: 400;
+  font-size: 1rem;
+  color: var(--text-dark);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+.self-content {
+  display: flex;
+  flex-direction: column;
+  gap: 6rem;
+}
+
+.self-intro {
+  text-align: center;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.intro-line-1,
+.intro-line-2 {
+  font-family: var(--font-golas);
+  font-weight: 700;
+  font-size: clamp(1.5rem, 4vw, 3rem);
+  color: var(--text-dark);
+  line-height: 1.2;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.intro-line-2 {
+  margin-top: 1.5rem;
+}
+
+.why-me-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: flex-start;
+}
+
+.why-me-left {
+  display: flex;
+  align-items: flex-start;
+}
+
+.why-me-title {
+  font-family: var(--font-golas);
+  font-weight: 700;
+  font-size: clamp(3rem, 8vw, 8rem);
+  color: var(--text-dark);
+  line-height: 1;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.why-me-right {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.why-me-text {
+  font-family: var(--font-golas);
+  font-weight: 400;
+  font-size: 1rem;
+  color: var(--text-dark);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.more-about-link {
+  font-family: var(--font-golas);
+  font-weight: 400;
+  font-size: 0.875rem;
+  color: var(--text-dark);
+  text-decoration: none;
+  margin-top: 1rem;
+  transition: opacity 0.3s;
+}
+
+.more-about-link:hover {
+  opacity: 0.7;
+}
+
+@media screen and (max-width: 968px) {
+  .why-me-section {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .why-me-left {
+    justify-content: center;
+  }
+
+  .self-section {
+    padding: 3rem 2rem;
+  }
+}

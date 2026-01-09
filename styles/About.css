@@ -1,0 +1,155 @@
+.about-section {
+  min-height: 100vh;
+  padding: 10rem 3rem;
+  display: flex;
+  align-items: flex-start;
+}
+
+.about-container {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.about-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 4rem;
+  position: relative;
+}
+
+.section-number {
+  font-family: var(--font-archivo);
+  font-weight: 400;
+  font-size: 20px;
+  color: var(--text-dark);
+  letter-spacing: 0.05em;
+}
+
+.section-label {
+  font-family: var(--font-archivo);
+  font-weight: 400;
+  font-size: 20px;
+  color: var(--text-dark);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 4rem;
+  align-items: flex-start;
+}
+
+.about-left {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.illustration-container {
+  width: 100%;
+  max-width: 400px;
+  display: flex;
+  justify-content: center;
+}
+
+.person-illustration {
+  width: 100%;
+  height: auto;
+}
+
+.about-right {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.about-greeting {
+  font-family: var(--font-degular);
+  font-weight: 700;
+  font-size: clamp(2rem, 5vw, 6rem);
+  color: var(--text-dark);
+  line-height: 1;
+  margin: 0;
+}
+
+.about-subtitle {
+  font-family: var(--font-degular);
+  font-weight: 400;
+  font-size: 0.875rem;
+  color: var(--text-dark);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.about-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  position: relative;
+  margin: 2rem 0;
+}
+
+.about-section-title {
+  font-family: var(--font-degular);
+  font-weight: 700;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  color: var(--text-dark);
+  line-height: 1.2;
+  margin: 0;
+}
+
+.about-section-subtitle {
+  font-family: var(--font-degular);
+  font-weight: 700;
+  font-size: clamp(3rem, 5vw, 6rem);
+  color: var(--text-dark);
+  line-height: 1.2;
+  margin: 0;
+}
+
+.short-annotation {
+  position: absolute;
+  left: 200px;
+  top: 80px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+
+
+.about-text {
+  font-family: var(--font-golas);
+  font-weight: 400;
+  font-size: 1rem;
+  color: var(--text-dark);
+  line-height: 1.8;
+  margin: 0;
+  max-width: 600px;
+}
+
+@media screen and (max-width: 968px) {
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+
+  .about-left {
+    order: 2;
+  }
+
+  .about-right {
+    order: 1;
+  }
+
+  .about-section {
+    padding: 3rem 2rem;
+  }
+}
