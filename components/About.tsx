@@ -20,7 +20,7 @@ function About({ section }: AboutProps) {
             <div className="illustration-container">
               <img
                 className="person-illustration"
-                src="../docs/girl.png"
+                src="./docs/girl.png"
                 alt="Illustration of a person"
               />
             </div>

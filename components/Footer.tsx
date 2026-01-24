@@ -15,11 +15,10 @@ function Footer() {
             <a href="https://www.linkedin.com/in/sreesriya-desaraju-7399a9257" target="_blank" rel="noopener noreferrer" className="footer-link">
               LinkedIn
             </a>
-            <span className="footer-separator">,</span>
             <a href="https://github.com/Sriyadesaraju" target="_blank" rel="noopener noreferrer" className="footer-link">
               Github
             </a>
-            <a href="/docs/SriyaResume.pdf" target="_blank" rel="noopener noreferrer" className="footer-link">
+            <a href="./docs/SriyaResume.pdf" target="_blank" rel="noopener noreferrer" className="footer-link">
               Resume
             </a>
           </div>
